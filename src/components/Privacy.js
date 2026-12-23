@@ -5,7 +5,7 @@ export default function Privacy() {
         <div className="policy-page">
             <div className="policy-container">
                 <h1>Privacy Policy</h1>
-                <p className="policy-updated">Last Updated: January 2025</p>
+                <p className="policy-updated">Last Updated: December 2026</p>
 
                 <section className="policy-section">
                     <h2>Introduction</h2>
@@ -13,7 +13,7 @@ export default function Privacy() {
                         Big Hit Barbershop ("we," "our," or "us") respects your privacy and is committed
                         to protecting your personal information. This Privacy Policy explains how we
                         collect, use, disclose, and safeguard your information when you visit our
-                        website or use our services.
+                        website, use the Big Hit Barbershop mobile app, or use our services.
                     </p>
                 </section>
 
@@ -37,6 +37,28 @@ export default function Privacy() {
                         <li>Pages visited and time spent on pages</li>
                         <li>Referring website addresses</li>
                     </ul>
+
+                    <h3>Our Mobile App</h3>
+                    <p>
+                        The Big Hit Barbershop app does not require you to create an account. If you
+                        choose to allow notifications, the app stores:
+                    </p>
+                    <ul>
+                        <li>A push notification token for your device (a random identifier used only to deliver notifications)</li>
+                        <li>Whether you have opted in to booking reminders</li>
+                        <li>The date you last opened the app, so we can send an occasional reminder to book if it has been a while</li>
+                    </ul>
+                    <p>
+                        This information is not linked to your name, email address, or phone number,
+                        is not used for advertising or tracking, and is never sold. Notifications are
+                        delivered through Expo's push notification service and the Apple Push
+                        Notification service. Appointments booked through the app are handled by our
+                        booking platform, GetSquire, under its own privacy policy.
+                    </p>
+                    <p>
+                        You can turn off booking reminders at any time under Info &rarr; Notifications in
+                        the app, or turn off all notifications for the app in your device's Settings.
+                    </p>
                 </section>
 
                 <section className="policy-section">
@@ -47,6 +69,7 @@ export default function Privacy() {
                         <li>Communicate with you about your appointments and our services</li>
                         <li>Process payments for services rendered</li>
                         <li>Send promotional offers and updates (with your consent)</li>
+                        <li>Send shop updates and booking reminders through our app (only if you allow notifications)</li>
                         <li>Improve our website and services</li>
                         <li>Respond to your inquiries and provide customer support</li>
                         <li>Comply with legal obligations</li>
@@ -61,7 +84,8 @@ export default function Privacy() {
                     </p>
                     <ul>
                         <li><strong>Service Providers:</strong> Third-party companies that help us operate
-                            our business (e.g., appointment booking platforms, payment processors)</li>
+                            our business (e.g., appointment booking platforms, payment processors,
+                            website and app hosting, and push notification delivery)</li>
                         <li><strong>Legal Requirements:</strong> When required by law or to protect our rights</li>
                         <li><strong>Business Transfers:</strong> In connection with a merger, acquisition,
                             or sale of assets</li>
@@ -85,6 +109,15 @@ export default function Privacy() {
                         personal information against unauthorized access, alteration, disclosure, or
                         destruction. However, no method of transmission over the internet is 100% secure,
                         and we cannot guarantee absolute security.
+                    </p>
+                </section>
+
+                <section className="policy-section">
+                    <h2>Data Retention</h2>
+                    <p>
+                        We keep personal information only for as long as needed to provide our services
+                        or as required by law. App notification data is deleted when it is no longer
+                        valid (for example, after the app is deleted from a device) or upon request.
                     </p>
                 </section>
 

@@ -5,14 +5,14 @@ export default function Terms() {
         <div className="policy-page">
             <div className="policy-container">
                 <h1>Terms of Service</h1>
-                <p className="policy-updated">Last Updated: January 2025</p>
+                <p className="policy-updated">Last Updated: December 2026</p>
 
                 <section className="policy-section">
                     <h2>1. Acceptance of Terms</h2>
                     <p>
-                        By accessing and using the Big Hit Barbershop website and services, you accept
+                        By accessing and using the Big Hit Barbershop website, mobile app, and services, you accept
                         and agree to be bound by the terms and provisions of this agreement. If you do
-                        not agree to these terms, please do not use our website or services.
+                        not agree to these terms, please do not use our website, app, or services.
                     </p>
                 </section>
 
@@ -37,7 +37,18 @@ export default function Terms() {
                 </section>
 
                 <section className="policy-section">
-                    <h2>4. Cancellation Policy</h2>
+                    <h2>4. Mobile App</h2>
+                    <ul>
+                        <li>The Big Hit Barbershop app is free to download and use</li>
+                        <li>Appointments booked through the app are handled by our booking platform (GetSquire) and are subject to its terms</li>
+                        <li>Notifications are optional and can be turned off at any time in the app or in your device's Settings</li>
+                        <li>Shop hours, services, and announcements shown in the app are provided for convenience and may change without notice</li>
+                        <li>If you downloaded the app from the Apple App Store, your use of the app is also subject to Apple's standard Licensed Application End User License Agreement</li>
+                    </ul>
+                </section>
+
+                <section className="policy-section">
+                    <h2>5. Cancellation Policy</h2>
                     <p>
                         We understand that plans change. We ask that you provide at least 2 hours notice
                         if you need to cancel or reschedule your appointment. Repeated no-shows or
@@ -46,7 +57,7 @@ export default function Terms() {
                 </section>
 
                 <section className="policy-section">
-                    <h2>5. Payment</h2>
+                    <h2>6. Payment</h2>
                     <ul>
                         <li>Payment is due at the time of service</li>
                         <li>We accept cash or online payments</li>
@@ -57,7 +68,7 @@ export default function Terms() {
                 </section>
 
                 <section className="policy-section">
-                    <h2>6. Health & Safety</h2>
+                    <h2>7. Health & Safety</h2>
                     <p>
                         The health and safety of our clients and staff is our top priority. We maintain
                         strict sanitation standards and follow all local health regulations. We reserve
@@ -67,7 +78,7 @@ export default function Terms() {
                 </section>
 
                 <section className="policy-section">
-                    <h2>7. Conduct</h2>
+                    <h2>8. Conduct</h2>
                     <p>
                         We strive to maintain a welcoming and respectful environment for all clients.
                         We reserve the right to refuse or terminate services to anyone who:
@@ -81,25 +92,25 @@ export default function Terms() {
                 </section>
 
                 <section className="policy-section">
-                    <h2>8. Intellectual Property</h2>
+                    <h2>9. Intellectual Property</h2>
                     <p>
-                        All content on this website, including text, images, logos, and graphics, is
+                        All content on this website and in our app, including text, images, logos, and graphics, is
                         the property of Big Hit Barbershop and is protected by copyright laws.
                         Unauthorized use or reproduction is prohibited.
                     </p>
                 </section>
 
                 <section className="policy-section">
-                    <h2>9. Limitation of Liability</h2>
+                    <h2>10. Limitation of Liability</h2>
                     <p>
                         Big Hit Barbershop is not liable for any damages resulting from the use of our
-                        services or website. Our total liability shall not exceed the amount paid for
+                        services, website, or app. Our total liability shall not exceed the amount paid for
                         the specific service in question.
                     </p>
                 </section>
 
                 <section className="policy-section">
-                    <h2>10. Changes to Terms</h2>
+                    <h2>11. Changes to Terms</h2>
                     <p>
                         We reserve the right to modify these terms at any time. Changes will be effective
                         immediately upon posting to this website. Your continued use of our services
@@ -108,7 +119,7 @@ export default function Terms() {
                 </section>
 
                 <section className="policy-section">
-                    <h2>11. Contact Information</h2>
+                    <h2>12. Contact Information</h2>
                     <p>For questions about these Terms of Service, please contact us:</p>
                     <div className="policy-contact">
                         <p><strong>Las Vegas:</strong> (702) 675-6448</p>

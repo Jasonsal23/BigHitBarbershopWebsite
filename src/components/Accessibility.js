@@ -5,7 +5,7 @@ export default function Accessibility() {
         <div className="policy-page">
             <div className="policy-container">
                 <h1>Accessibility Statement</h1>
-                <p className="policy-updated">Last Updated: January 2025</p>
+                <p className="policy-updated">Last Updated: December 2026</p>
 
                 <section className="policy-section">
                     <h2>Our Commitment</h2>
@@ -28,6 +28,19 @@ export default function Accessibility() {
                         <li>Descriptive link text</li>
                         <li>Responsive design that adapts to different screen sizes and devices</li>
                         <li>ARIA labels for screen reader compatibility</li>
+                    </ul>
+                </section>
+
+                <section className="policy-section">
+                    <h2>Mobile App Accessibility</h2>
+                    <p>Our iPhone app is built with accessibility in mind:</p>
+                    <ul>
+                        <li>VoiceOver labels on buttons, tabs, and key information</li>
+                        <li>Text that scales with your device's Larger Text (Dynamic Type) setting</li>
+                        <li>High-contrast light text on dark backgrounds</li>
+                        <li>Respects the Reduce Motion setting by turning off photo zoom animations</li>
+                        <li>Tap-to-call and one-tap directions to the shop</li>
+                        <li>Layouts that adapt to larger and foldable screens, including iPhone Duo</li>
                     </ul>
                 </section>
 
@@ -55,7 +68,7 @@ export default function Accessibility() {
                 <section className="policy-section">
                     <h2>Feedback</h2>
                     <p>
-                        We welcome your feedback on the accessibility of the Big Hit Barbershop website.
+                        We welcome your feedback on the accessibility of the Big Hit Barbershop website and app.
                         If you encounter any accessibility barriers or have suggestions for improvement,
                         please contact us:
                     </p>
@@ -72,7 +85,7 @@ export default function Accessibility() {
                 <section className="policy-section">
                     <h2>Continuous Improvement</h2>
                     <p>
-                        We are continuously working to improve the accessibility of our website and
+                        We are continuously working to improve the accessibility of our website, app, and
                         services. If you have any questions or suggestions regarding accessibility at
                         Big Hit Barbershop, please don't hesitate to reach out to us.
                     </p>
